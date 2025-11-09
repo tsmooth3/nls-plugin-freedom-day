@@ -130,11 +130,11 @@ class Freedom(BoardBase):
             #choose one of three daily images to draw based on days to xmas and draw it
             if t_now % 3 == 0:
                 if t_now % 2 == 0:
-                    freedom_image = Image.open('assets/images/fireworks.gif')
+                    freedom_image = Image.open(f'{self.board_dir}/assets/images/fireworks.gif')
                     x_pos = 0
                     y_pos = 0
                 else:
-                    freedom_image = Image.open('assets/images/64flag.gif')
+                    freedom_image = Image.open(f'{self.board_dir}/assets/images/64flag.gif')
                     x_pos = 8
                     y_pos = -4
                 self.matrix.clear()
@@ -197,11 +197,11 @@ class Freedom(BoardBase):
         
             #choose one of three daily images to draw based on days to xmas and draw it
             if self.days_to_freedom % 3 == 0:
-                freedom_image = Image.open('assets/images/64flag.gif')
+                freedom_image = Image.open(f'{self.board_dir}/assets/images/64flag.gif')
             elif self.days_to_freedom % 3 == 2:
-                freedom_image = Image.open('assets/images/64flag.gif')
+                freedom_image = Image.open(f'{self.board_dir}/assets/images/64flag.gif')
             else:
-                freedom_image = Image.open('assets/images/64flag.gif')
+                freedom_image = Image.open(f'{self.board_dir}/assets/images/64flag.gif')
 
             self.matrix.clear()
             try:
